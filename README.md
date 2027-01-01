@@ -1,5 +1,7 @@
 # realtime-collaborative-editor
 
+[![CI](https://github.com/mueezahmed455/realtime-collaborative-editor/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/realtime-collaborative-editor/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript core for collaborative text editing, built on Node.js 24 native TypeScript execution and `node:test`.
 
 ## Scope
